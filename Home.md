@@ -10,10 +10,10 @@ Many of these options should be self-explanatory, such as the dimensions and pos
 Easily the most pertinent setting is `MiniMap Image Mode`, which can be set to either `Image` or `Scene`.
 
 `Image` allows you to specify a static image to use for the minimap.
-![image](https://github.com/user-attachments/assets/0db4aabe-8261-4363-8013-29bd91b97775)
+<img width="400" src="https://github.com/user-attachments/assets/0db4aabe-8261-4363-8013-29bd91b97775">
 
 `Scene` will let you select a scene to display in the minimap.
-![image](https://github.com/user-attachments/assets/6e1f1774-deec-4abf-84ca-c506fe5c86aa)
+<img width="400" src="https://github.com/user-attachments/assets/6e1f1774-deec-4abf-84ca-c506fe5c86aa">
 
 Scene rendering mode can display a scene other than the one that is currently active, but does come with some restrictions.  See [Scene Rendering](https://github.com/Unarekin/FoundryVTT-MicroMap/wiki/Scene-Rendering) for more detail.
 
