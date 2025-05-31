@@ -4,7 +4,6 @@ An overlay is an image that is overlayed on top of the actual map image.
 
 ### Overlay Sizing
 
-
 The overlay is automatically sized to the same dimensions as the minimap itself, using a method known as [9-slice scaling](https://en.wikipedia.org/wiki/9-slice_scaling).
 
 This method involves splitting the image into a 3x3 grid -- 9 slices.  When the image is resized, it follows a few rules:
