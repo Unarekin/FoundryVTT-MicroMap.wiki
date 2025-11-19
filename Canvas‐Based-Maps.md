@@ -2,11 +2,13 @@ Setting the MiniMap Image Mode setting to `canvas` allows you to use the [Canvas
 
 > [!IMPORTANT]
 > When drawing to this canvas, you *must* call `saveCanvas` afterwards, or the changes will not be saved and propagated to other users.
+> This function will likely take a second or more to execute, which unfortunately makes this feature unsuitable for ad-hoc animations.
 
 ## Canvas Data Size
 The canvas map mode uses raw pixel data, which can get large quickly.  Each pixel is 4 bytes large, so a 512x512 canvas would be ~1MB, and a 1024x1024 canvas would be a little over 4MB in size.
 
 When the `saveCanvas` function is called, this data is stored in Foundry's database and sent to every other connected user.  Using overly large canvas sizes can cause network issues.
+
 
 
 ## Cross-Origin Security and Tainted Canvases
